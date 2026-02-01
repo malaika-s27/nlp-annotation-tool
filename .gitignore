@@ -1,0 +1,5 @@
+__pycache__/
+.env/
+data/annotations/
+data/backup/
+data/summaries/
